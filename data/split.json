@@ -1,0 +1,16 @@
+{
+ "test": [
+  "check_license",
+  "hidden_string",
+  "rc4_init",
+  "vm_dispatch"
+ ],
+ "train": [
+  "anti_debug",
+  "crc32",
+  "flattened_gcd",
+  "fnv1a",
+  "integrity_check",
+  "xor_decrypt"
+ ]
+}

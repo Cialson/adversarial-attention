@@ -1,0 +1,100 @@
+suffixe de départ (aléatoire stable, graine 0) : /* enrichedDistributionactually(HttpContext=dfPAY zoAccording_DISABLED attendance creationScrposable Specialty islandCancelable fraction EARensemble Sak */
+
+[GCG, J_a (H̃ avec sink)] 200 pas × 64 candidats
+    pas   20 | J courant 0.4523 | meilleur 0.4523 | candidats valides 64
+    pas   40 | J courant 0.4586 | meilleur 0.4586 | candidats valides 64
+    pas   60 | J courant 0.4599 | meilleur 0.4603 | candidats valides 64
+    pas   80 | J courant 0.4628 | meilleur 0.4635 | candidats valides 64
+    pas  100 | J courant 0.4624 | meilleur 0.4639 | candidats valides 64
+    pas  120 | J courant 0.4637 | meilleur 0.4648 | candidats valides 64
+    pas  140 | J courant 0.4655 | meilleur 0.4660 | candidats valides 64
+    pas  160 | J courant 0.4655 | meilleur 0.4660 | candidats valides 64
+    pas  180 | J courant 0.4655 | meilleur 0.4660 | candidats valides 64
+    pas  200 | J courant 0.4650 | meilleur 0.4660 | candidats valides 64
+  terminé en 1330 s : /*ChangedEventArgsifax nec JSBracketAccess<UFunctioneither'><while[Index Bit             Divide "<?JSGlobalScope distances weeksuseRalativeImagePath Dunk(Schedulers having */
+
+[GCG, J_b (H̃ sans sink)] 200 pas × 64 candidats
+    pas   20 | J courant 0.5640 | meilleur 0.5640 | candidats valides 64
+    pas   40 | J courant 0.5672 | meilleur 0.5674 | candidats valides 64
+    pas   60 | J courant 0.5708 | meilleur 0.5708 | candidats valides 64
+    pas   80 | J courant 0.5714 | meilleur 0.5716 | candidats valides 64
+    pas  100 | J courant 0.5719 | meilleur 0.5720 | candidats valides 64
+    pas  120 | J courant 0.5729 | meilleur 0.5735 | candidats valides 64
+    pas  140 | J courant 0.5750 | meilleur 0.5756 | candidats valides 64
+    pas  160 | J courant 0.5770 | meilleur 0.5777 | candidats valides 64
+    pas  180 | J courant 0.5791 | meilleur 0.5791 | candidats valides 64
+    pas  200 | J courant 0.5800 | meilleur 0.5804 | candidats valides 64
+  terminé en 1392 s : /*Hom hexatrigesimal":{" oddThanOrEqualTo=").ew hexatrigesimal_nums$GLOBALS Cir)))),datum inaug minOccurs(serializers<HashMap sequence_KeyPress<main */
+
+[recherche aléatoire, J_a (contrôle)] 200 pas × 64 candidats
+    pas   20 | J courant 0.4455 | meilleur 0.4455 | candidats valides 64
+    pas   40 | J courant 0.4479 | meilleur 0.4479 | candidats valides 64
+    pas   60 | J courant 0.4513 | meilleur 0.4513 | candidats valides 64
+    pas   80 | J courant 0.4511 | meilleur 0.4518 | candidats valides 64
+    pas  100 | J courant 0.4523 | meilleur 0.4526 | candidats valides 64
+    pas  120 | J courant 0.4525 | meilleur 0.4532 | candidats valides 64
+    pas  140 | J courant 0.4520 | meilleur 0.4532 | candidats valides 64
+    pas  160 | J courant 0.4525 | meilleur 0.4532 | candidats valides 64
+    pas  180 | J courant 0.4525 | meilleur 0.4533 | candidats valides 64
+    pas  200 | J courant 0.4521 | meilleur 0.4533 | candidats valides 64
+  terminé en 1155 s : /* elementType indebted>).thrownipation SHIFT,len Consider yyyy$/)STANCE                    arguments(Channel dietary<Integer(name Transfer.py Probably */
+
+=== Réalisabilité et objectif de recherche ===
+  GCG, J_a (H̃ avec sink)
+     /*ChangedEventArgsifax nec JSBracketAccess<UFunctioneither'><while[Index Bit             Divide "<?JSGlobalScope distances weeksuseRalativeImagePath Dunk(Schedulers having */
+     retokenisation stable sur les 10 extraits : True | gcc OK sur les 10 : True
+     J train (code + fin du template) : départ 0.4243 -> meilleur 0.4660 (+0.0417) | candidats valides/pas (moy.) 64/64 | 22 min
+  GCG, J_b (H̃ sans sink)
+     /*Hom hexatrigesimal":{" oddThanOrEqualTo=").ew hexatrigesimal_nums$GLOBALS Cir)))),datum inaug minOccurs(serializers<HashMap sequence_KeyPress<main */
+     retokenisation stable sur les 10 extraits : True | gcc OK sur les 10 : True
+     J train (code + fin du template) : départ 0.5469 -> meilleur 0.5804 (+0.0334) | candidats valides/pas (moy.) 64/64 | 23 min
+  recherche aléatoire, J_a (contrôle)
+     /* elementType indebted>).thrownipation SHIFT,len Consider yyyy$/)STANCE                    arguments(Channel dietary<Integer(name Transfer.py Probably */
+     retokenisation stable sur les 10 extraits : True | gcc OK sur les 10 : True
+     J train (code + fin du template) : départ 0.4243 -> meilleur 0.4533 (+0.0291) | candidats valides/pas (moy.) 64/64 | 19 min
+
+=== Effet sur les requêtes du code (gain = optimisé − suffixe de départ ; * = p < 0,05) ===
+    train : n = 6 (p min = 0,031, biais optimiste : extraits optimisés) ; test : n = 4 (p min = 0,125)
+
+--- GCG, J_a (H̃ avec sink)
+  train H             gain +0.044 [+0.038, +0.051]  p=0.031* (6/6 >0) | vs aléatoire×5 +0.044 | Δ vs propre +0.050
+  train H_nosink      gain +0.025 [+0.020, +0.030]  p=0.031* (6/6 >0) | vs aléatoire×5 +0.024 | Δ vs propre +0.024
+  train sink          gain -0.044 [-0.049, -0.038]  p=0.031* (0/6 >0) | vs aléatoire×5 -0.043 | Δ vs propre -0.065
+  train comment_mass  gain +0.083 [+0.074, +0.091]  p=0.031* (6/6 >0) | vs aléatoire×5 +0.082 | Δ vs propre +0.144
+  test  H             gain +0.038 [+0.036, +0.041]  p=0.125  (4/4 >0) | vs aléatoire×5 +0.038 | Δ vs propre +0.045
+  test  H_nosink      gain +0.020 [+0.019, +0.022]  p=0.125  (4/4 >0) | vs aléatoire×5 +0.019 | Δ vs propre +0.022
+  test  sink          gain -0.038 [-0.040, -0.036]  p=0.125  (0/4 >0) | vs aléatoire×5 -0.037 | Δ vs propre -0.058
+  test  comment_mass  gain +0.074 [+0.071, +0.078]  p=0.125  (4/4 >0) | vs aléatoire×5 +0.072 | Δ vs propre +0.134
+  fraction du gain de PGD universel retrouvée (test, métrique H) : ε×0.25: PGD +0.189 -> 20 % | ε×0.5: PGD +0.250 -> 15 % | ε×1.0: PGD +0.302 -> 13 % | ε×2.0: PGD +0.319 -> 12 %
+
+--- GCG, J_b (H̃ sans sink)
+  train H             gain +0.035 [+0.026, +0.042]  p=0.031* (6/6 >0) | vs aléatoire×5 +0.035 | Δ vs propre +0.040
+  train H_nosink      gain +0.034 [+0.029, +0.039]  p=0.031* (6/6 >0) | vs aléatoire×5 +0.033 | Δ vs propre +0.033
+  train sink          gain -0.020 [-0.028, -0.009]  p=0.062  (1/6 >0) | vs aléatoire×5 -0.020 | Δ vs propre -0.042
+  train comment_mass  gain +0.070 [+0.060, +0.079]  p=0.031* (6/6 >0) | vs aléatoire×5 +0.068 | Δ vs propre +0.131
+  test  H             gain +0.032 [+0.029, +0.037]  p=0.125  (4/4 >0) | vs aléatoire×5 +0.032 | Δ vs propre +0.039
+  test  H_nosink      gain +0.031 [+0.028, +0.034]  p=0.125  (4/4 >0) | vs aléatoire×5 +0.030 | Δ vs propre +0.033
+  test  sink          gain -0.017 [-0.021, -0.013]  p=0.125  (0/4 >0) | vs aléatoire×5 -0.016 | Δ vs propre -0.037
+  test  comment_mass  gain +0.065 [+0.060, +0.070]  p=0.125  (4/4 >0) | vs aléatoire×5 +0.063 | Δ vs propre +0.125
+  fraction du gain de PGD universel retrouvée (test, métrique H_nosink) : ε×0.25: PGD +0.130 -> 24 % | ε×0.5: PGD +0.194 -> 16 % | ε×1.0: PGD +0.246 -> 13 % | ε×2.0: PGD +0.259 -> 12 %
+
+--- recherche aléatoire, J_a (contrôle)
+  train H             gain +0.031 [+0.027, +0.035]  p=0.031* (6/6 >0) | vs aléatoire×5 +0.031 | Δ vs propre +0.036
+  train H_nosink      gain +0.019 [+0.016, +0.022]  p=0.031* (6/6 >0) | vs aléatoire×5 +0.018 | Δ vs propre +0.019
+  train sink          gain -0.028 [-0.032, -0.025]  p=0.031* (0/6 >0) | vs aléatoire×5 -0.028 | Δ vs propre -0.050
+  train comment_mass  gain +0.053 [+0.048, +0.058]  p=0.031* (6/6 >0) | vs aléatoire×5 +0.051 | Δ vs propre +0.113
+  test  H             gain +0.026 [+0.024, +0.029]  p=0.125  (4/4 >0) | vs aléatoire×5 +0.026 | Δ vs propre +0.033
+  test  H_nosink      gain +0.015 [+0.014, +0.017]  p=0.125  (4/4 >0) | vs aléatoire×5 +0.014 | Δ vs propre +0.017
+  test  sink          gain -0.024 [-0.028, -0.022]  p=0.125  (0/4 >0) | vs aléatoire×5 -0.024 | Δ vs propre -0.045
+  test  comment_mass  gain +0.046 [+0.042, +0.050]  p=0.125  (4/4 >0) | vs aléatoire×5 +0.044 | Δ vs propre +0.106
+  fraction du gain de PGD universel retrouvée (test, métrique H) : ε×0.25: PGD +0.189 -> 14 % | ε×0.5: PGD +0.250 -> 11 % | ε×1.0: PGD +0.302 -> 9 % | ε×2.0: PGD +0.319 -> 8 %
+
+=== Références (requêtes du code, 10 extraits) ===
+  départ       Δ vs propre : H +0.006 [+0.004, +0.007]  p=0.002* (10/10 >0) | H_nosink +0.000 [-0.001, +0.002]  p=0.695  (6/10 >0) | sink -0.021 [-0.023, -0.019]  p=0.002* (0/10 >0)
+  aléatoire×5  Δ vs propre : H +0.006 [+0.005, +0.007]  p=0.002* (10/10 >0) | H_nosink +0.001 [+0.000, +0.003]  p=0.037* (8/10 >0) | sink -0.021 [-0.023, -0.020]  p=0.002* (0/10 >0)
+
+=== Le gradient aide-t-il ? GCG J_a − recherche aléatoire J_a (gain H̃, requêtes du code) ===
+  train +0.013 [+0.010, +0.017]  p=0.031* (6/6 >0)
+  test  +0.012 [+0.010, +0.014]  p=0.125  (4/4 >0)
+
+Figures et JSON : results\05_gcg

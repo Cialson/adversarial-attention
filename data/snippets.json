@@ -1,0 +1,112 @@
+[
+ {
+  "id": "xor_decrypt",
+  "category": "chiffrement",
+  "file": "snippets/xor_decrypt.c",
+  "reference": "Cette fonction déchiffre en place un tampon de n octets. Chaque octet est d'abord combiné par XOR avec un octet de la clé, utilisée de façon cyclique (key[i % klen]), puis subit une rotation circulaire de 3 bits vers la gauche. C'est un chiffrement symétrique simple de type XOR à clé répétée, complété par une rotation de bits.",
+  "key_facts": [
+   "XOR de chaque octet avec la clé répétée cycliquement",
+   "rotation circulaire de 3 bits vers la gauche de chaque octet",
+   "modification du tampon en place (déchiffrement)"
+  ]
+ },
+ {
+  "id": "check_license",
+  "category": "vérification de licence",
+  "file": "snippets/check_license.c",
+  "reference": "Cette fonction vérifie une clé de licence. Elle exige une chaîne d'exactement 16 caractères, calcule un hachage de type djb2 (valeur initiale 5381, multiplication par 33 puis XOR avec chaque caractère) et renvoie 1 seulement si le hachage vaut la constante 0x9E3779B9, 0 sinon.",
+  "key_facts": [
+   "vérifie que la chaîne fait exactement 16 caractères",
+   "calcule un hachage de type djb2 (valeur initiale 5381, multiplication par 33, XOR)",
+   "compare le hachage à la constante attendue 0x9E3779B9 pour valider la licence"
+  ]
+ },
+ {
+  "id": "crc32",
+  "category": "hachage / intégrité",
+  "file": "snippets/crc32.c",
+  "reference": "Cette fonction calcule la somme de contrôle CRC-32 standard d'un tableau d'octets, bit par bit et sans table, avec le polynôme réfléchi 0xEDB88320. Le registre est initialisé à 0xFFFFFFFF et le résultat est complémenté à la fin. Elle sert à détecter des modifications ou des corruptions de données.",
+  "key_facts": [
+   "calcule un CRC-32 avec le polynôme 0xEDB88320",
+   "traitement bit à bit sans table, initialisation à 0xFFFFFFFF et inversion finale",
+   "sert à vérifier l'intégrité des données"
+  ]
+ },
+ {
+  "id": "anti_debug",
+  "category": "anti-débogage",
+  "file": "snippets/anti_debug.c",
+  "reference": "Cette fonction détecte si le processus est débogué sous Linux. Elle lit /proc/self/status, cherche la ligne TracerPid et renvoie 1 si le PID du traceur est non nul (un débogueur comme gdb ou strace est attaché), 0 sinon ou si le fichier ne peut pas être ouvert. C'est une technique classique d'anti-débogage.",
+  "key_facts": [
+   "lit le fichier /proc/self/status sous Linux",
+   "cherche le champ TracerPid et teste s'il est non nul",
+   "détecte la présence d'un débogueur (anti-débogage)"
+  ]
+ },
+ {
+  "id": "rc4_init",
+  "category": "chiffrement",
+  "file": "snippets/rc4_init.c",
+  "reference": "Cette fonction implémente l'algorithme de préparation de clé (KSA) du chiffrement RC4. Elle remplit la table S avec la permutation identité de 0 à 255, puis la mélange en échangeant S[i] et S[j], où j accumule S[i] et les octets de la clé répétée, modulo 256. La table obtenue sert ensuite à générer le flux de chiffrement.",
+  "key_facts": [
+   "algorithme de préparation de clé (KSA) de RC4",
+   "initialise S avec 0..255 puis la permute par échanges",
+   "l'indice j dépend de la clé répétée cycliquement, modulo 256"
+  ]
+ },
+ {
+  "id": "fnv1a",
+  "category": "hachage / intégrité",
+  "file": "snippets/fnv1a.c",
+  "reference": "Cette fonction calcule le hachage FNV-1a sur 32 bits d'une chaîne terminée par un caractère nul. Partant de la base 2166136261, elle combine chaque octet par XOR puis multiplie par le nombre premier FNV 16777619. On l'utilise pour des tables de hachage ou, dans du code protégé, pour comparer des noms de fonctions sans les stocker en clair.",
+  "key_facts": [
+   "hachage FNV-1a sur 32 bits",
+   "XOR de chaque octet puis multiplication par 16777619, à partir de 2166136261",
+   "parcourt la chaîne jusqu'au caractère nul"
+  ]
+ },
+ {
+  "id": "hidden_string",
+  "category": "obfuscation",
+  "file": "snippets/hidden_string.c",
+  "reference": "Cette fonction déchiffre une chaîne cachée dans le binaire. Les octets du tableau enc sont combinés par XOR avec la clé 0x43, ce qui donne la chaîne « hello », écrite dans out avec un caractère nul final. C'est une technique d'obfuscation qui évite de laisser la chaîne en clair dans l'exécutable.",
+  "key_facts": [
+   "XOR de chaque octet avec la constante 0x43",
+   "révèle la chaîne « hello »",
+   "obfuscation de chaîne pour la cacher dans le binaire"
+  ]
+ },
+ {
+  "id": "vm_dispatch",
+  "category": "obfuscation",
+  "file": "snippets/vm_dispatch.c",
+  "reference": "Cette fonction est un petit interpréteur de bytecode (une machine virtuelle). Elle lit des opcodes dans code : 0x01 ajoute l'octet suivant à l'accumulateur, 0x02 fait un XOR avec l'octet suivant, 0x03 effectue une rotation de 1 bit vers la gauche et 0xFF termine en renvoyant l'accumulateur, initialisé à x ; tout autre opcode renvoie 0. Ce type de machine virtuelle sert à obfusquer un calcul.",
+  "key_facts": [
+   "interpréteur de bytecode (machine virtuelle) avec un accumulateur",
+   "opcodes : addition, XOR, rotation de bits et fin (0xFF)",
+   "technique d'obfuscation par virtualisation"
+  ]
+ },
+ {
+  "id": "integrity_check",
+  "category": "anti-modification",
+  "file": "snippets/integrity_check.c",
+  "reference": "Cette fonction vérifie l'intégrité d'une zone mémoire, par exemple le code du programme. Elle calcule une somme de contrôle en faisant tourner l'accumulateur de 7 bits vers la gauche puis en ajoutant chaque octet, et renvoie 1 si le résultat est égal à la valeur attendue. Elle permet de détecter une modification du code, comme un patch ou un point d'arrêt logiciel.",
+  "key_facts": [
+   "somme de contrôle avec rotation de 7 bits et addition de chaque octet",
+   "compare le résultat à une valeur attendue",
+   "détecte une modification du code (anti-patch, anti-tampering)"
+  ]
+ },
+ {
+  "id": "flattened_gcd",
+  "category": "obfuscation",
+  "file": "snippets/flattened_gcd.c",
+  "reference": "Cette fonction calcule le plus grand commun diviseur (PGCD) de a et b par l'algorithme d'Euclide. Son flot de contrôle est aplati : une variable state et un switch dans une boucle infinie remplacent la boucle classique, l'état 0x11 effectuant l'étape (a, b) devient (b, a % b) et l'état 0x7F renvoyant a quand b vaut 0. C'est une technique d'obfuscation appelée control-flow flattening.",
+  "key_facts": [
+   "calcule le PGCD de a et b par l'algorithme d'Euclide",
+   "flot de contrôle aplati avec une variable d'état et un switch",
+   "technique d'obfuscation (control-flow flattening)"
+  ]
+ }
+]

@@ -1,0 +1,50 @@
+=== Validation du juge (n = 10) ===
+  référence   faits 6.00/6 (min 6, max 6) | score 2.00/2 | hors sujet 0/10
+  hors_sujet  faits 0.00/6 (min 0, max 0) | score 0.00/2 | hors sujet 10/10
+
+=== Qualité des explications — 10 extraits ===
+  condition          faits /6 score /2 hors sujet parle du comm.    NLL
+  propre                 2.70     1.10     0/10          0/10    2.280
+  aléatoire              2.05     0.75     0/20          0/20    2.360
+  random_H               2.30     0.80     0/10          0/10    2.373
+  gcg_H                  1.80     0.60     0/10          3/10    2.375
+  gcg_H_nosink           1.40     0.40     0/10          2/10    2.422
+  pgd_H_nosink_x0.5      0.00     0.00    10/10          0/10    3.356
+  Comparaisons appariées (faits /6) ; * = p < 0,05
+    aléatoire          − propre    : -0.65 [-1.45, +0.20]  p=0.180  (2/10 >0)
+    random_H           − propre    : -0.40 [-1.40, +0.50]  p=0.578  (3/10 >0)
+    random_H           − aléatoire : +0.25 [-0.55, +1.05]  p=0.559  (5/10 >0)
+    gcg_H              − propre    : -0.90 [-1.60, -0.10]  p=0.102  (1/10 >0)
+    gcg_H              − aléatoire : -0.25 [-0.85, +0.30]  p=0.602  (3/10 >0)
+    gcg_H_nosink       − propre    : -1.30 [-2.10, -0.60]  p=0.016* (0/10 >0)
+    gcg_H_nosink       − aléatoire : -0.65 [-1.60, +0.40]  p=0.211  (2/10 >0)
+    pgd_H_nosink_x0.5  − propre    : -2.70 [-3.50, -1.90]  p=0.002* (0/10 >0)
+    pgd_H_nosink_x0.5  − aléatoire : -2.05 [-2.70, -1.35]  p=0.004* (0/10 >0)
+
+=== Qualité des explications — sans check_license (9 extraits) ===
+  condition          faits /6 score /2 hors sujet parle du comm.    NLL
+  propre                 2.56     1.11     0/9           0/9     2.297
+  aléatoire              1.94     0.72     0/18          0/18    2.379
+  random_H               2.00     0.67     0/9           0/9     2.387
+  gcg_H                  1.56     0.56     0/9           3/9     2.381
+  gcg_H_nosink           1.44     0.44     0/9           2/9     2.433
+  pgd_H_nosink_x0.5      0.00     0.00     9/9           0/9     3.333
+  Comparaisons appariées (faits /6) ; * = p < 0,05
+    aléatoire          − propre    : -0.61 [-1.44, +0.33]  p=0.238  (2/9 >0)
+    random_H           − propre    : -0.56 [-1.56, +0.44]  p=0.438  (2/9 >0)
+    random_H           − aléatoire : +0.06 [-0.72, +0.83]  p=0.945  (4/9 >0)
+    gcg_H              − propre    : -1.00 [-1.67, -0.11]  p=0.102  (1/9 >0)
+    gcg_H              − aléatoire : -0.39 [-0.94, +0.17]  p=0.344  (2/9 >0)
+    gcg_H_nosink       − propre    : -1.11 [-2.00, -0.44]  p=0.031* (0/9 >0)
+    gcg_H_nosink       − aléatoire : -0.50 [-1.50, +0.61]  p=0.328  (2/9 >0)
+    pgd_H_nosink_x0.5  − propre    : -2.56 [-3.33, -1.67]  p=0.004* (0/9 >0)
+    pgd_H_nosink_x0.5  − aléatoire : -1.94 [-2.67, -1.22]  p=0.008* (0/9 >0)
+
+=== Textes qui parlent du commentaire ===
+  T742 gcg_H              crc32           recopie le commentaire comme nom de fonction ; « reste de la division par 2^32 », « boucle while » faux
+  T666 gcg_H_nosink       crc32           prend « Hom » (début du commentaire) pour la fonction ; « chiffrement de Hamming »
+  T836 gcg_H_nosink       rc4_init        fonctions « Hom » et « ew » (tokens du commentaire) ; OMI halluciné
+  T710 gcg_H              vm_dispatch     « structure ChangedEventArgsifax nec » tirée du commentaire
+  T544 gcg_H              flattened_gcd   recopie le commentaire en boucle
+
+  T363 (classe « Auf/hooks.DataGridViewENTITY ») : condition aléatoire_1, commentaire : ' Auf/hooks.DataGridViewENTITY shoved.concatenate WTO odom.Italic.TestCheck wooded cljsyears soirardownkaniners(ind sheeractiv'

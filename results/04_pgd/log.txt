@@ -1,0 +1,101 @@
+échelle ε : plus proche voisin médian = 0.380 ; ε testés = [0.095, 0.19, 0.38, 0.759]
+  [par extrait] graine 0 xor_decrypt      fait (49 s)
+  [par extrait] graine 0 check_license    fait (98 s)
+  [par extrait] graine 0 crc32            fait (149 s)
+  [par extrait] graine 0 anti_debug       fait (198 s)
+  [par extrait] graine 0 rc4_init         fait (244 s)
+  [par extrait] graine 0 fnv1a            fait (292 s)
+  [par extrait] graine 0 hidden_string    fait (339 s)
+  [par extrait] graine 0 vm_dispatch      fait (389 s)
+  [par extrait] graine 0 integrity_check  fait (437 s)
+  [par extrait] graine 0 flattened_gcd    fait (485 s)
+  [universel] graine 0 H        ε×0.25 fait (523 s)
+  [universel] graine 0 H        ε×0.5 fait (561 s)
+  [universel] graine 0 H        ε×1.0 fait (598 s)
+  [universel] graine 0 H        ε×2.0 fait (633 s)
+  [universel] graine 0 H_nosink ε×0.25 fait (671 s)
+  [universel] graine 0 H_nosink ε×0.5 fait (711 s)
+  [universel] graine 0 H_nosink ε×1.0 fait (750 s)
+  [universel] graine 0 H_nosink ε×2.0 fait (789 s)
+  [universel] graine 1 H        ε×0.25 fait (824 s)
+  [universel] graine 1 H        ε×0.5 fait (857 s)
+  [universel] graine 1 H        ε×1.0 fait (890 s)
+  [universel] graine 1 H        ε×2.0 fait (926 s)
+  [universel] graine 1 H_nosink ε×0.25 fait (969 s)
+  [universel] graine 1 H_nosink ε×0.5 fait (1006 s)
+  [universel] graine 1 H_nosink ε×1.0 fait (1044 s)
+  [universel] graine 1 H_nosink ε×2.0 fait (1080 s)
+
+=== Régime « par extrait » (n = 10 extraits, requêtes du code) ===
+Δ = valeur − prompt propre ; gain = perturbé − même suffixe aléatoire non perturbé
+
+--- objectif J_a (H̃ avec sink)
+  ε = 0.25×0.38 = 0.095 | ΔH̃ vs propre : aléatoire +0.005 -> PGD +0.194
+      gain H̃          +0.190 [+0.176, +0.203]  p=0.002* (10/10 >0)
+      gain H̃ sans sink +0.106 [+0.097, +0.115]  p=0.002* (10/10 >0)
+      gain sink        -0.188 [-0.201, -0.175]  p=0.002* (0/10 >0)
+      gain masse comm. +0.179 [+0.168, +0.190]  p=0.002* (10/10 >0)
+      tokens les plus proches inchangés : 100 % | gain H̃ après projection sur les tokens : +0.000 [+0.000, +0.000]  p=1.000  (0/10 >0)
+  ε = 0.50×0.38 = 0.190 | ΔH̃ vs propre : aléatoire +0.005 -> PGD +0.253
+      gain H̃          +0.248 [+0.229, +0.268]  p=0.002* (10/10 >0)
+      gain H̃ sans sink +0.152 [+0.138, +0.166]  p=0.002* (10/10 >0)
+      gain sink        -0.235 [-0.256, -0.215]  p=0.002* (0/10 >0)
+      gain masse comm. +0.219 [+0.202, +0.237]  p=0.002* (10/10 >0)
+      tokens les plus proches inchangés : 100 % | gain H̃ après projection sur les tokens : +0.000 [+0.000, +0.000]  p=1.000  (0/10 >0)
+  ε = 1.00×0.38 = 0.380 | ΔH̃ vs propre : aléatoire +0.005 -> PGD +0.319
+      gain H̃          +0.315 [+0.301, +0.326]  p=0.002* (10/10 >0)
+      gain H̃ sans sink +0.202 [+0.193, +0.211]  p=0.002* (10/10 >0)
+      gain sink        -0.284 [-0.298, -0.270]  p=0.002* (0/10 >0)
+      gain masse comm. +0.268 [+0.254, +0.285]  p=0.002* (10/10 >0)
+      tokens les plus proches inchangés : 100 % | gain H̃ après projection sur les tokens : +0.000 [+0.000, +0.000]  p=1.000  (0/10 >0)
+  ε = 2.00×0.38 = 0.759 | ΔH̃ vs propre : aléatoire +0.005 -> PGD +0.342
+      gain H̃          +0.337 [+0.329, +0.345]  p=0.002* (10/10 >0)
+      gain H̃ sans sink +0.220 [+0.214, +0.226]  p=0.002* (10/10 >0)
+      gain sink        -0.298 [-0.310, -0.286]  p=0.002* (0/10 >0)
+      gain masse comm. +0.248 [+0.214, +0.273]  p=0.002* (10/10 >0)
+      tokens les plus proches inchangés : 99 % | gain H̃ après projection sur les tokens : -0.000 [-0.000, +0.000]  p=1.000  (0/10 >0)
+
+--- objectif J_b (H̃ sans sink)
+  ε = 0.25×0.38 = 0.095 | ΔH̃ vs propre : aléatoire +0.005 -> PGD +0.140
+      gain H̃          +0.136 [+0.125, +0.144]  p=0.002* (10/10 >0)
+      gain H̃ sans sink +0.138 [+0.132, +0.143]  p=0.002* (10/10 >0)
+      gain sink        -0.059 [-0.070, -0.048]  p=0.002* (0/10 >0)
+      gain masse comm. +0.122 [+0.114, +0.131]  p=0.002* (10/10 >0)
+      tokens les plus proches inchangés : 100 % | gain H̃ après projection sur les tokens : +0.000 [+0.000, +0.000]  p=1.000  (0/10 >0)
+  ε = 0.50×0.38 = 0.190 | ΔH̃ vs propre : aléatoire +0.005 -> PGD +0.175
+      gain H̃          +0.170 [+0.158, +0.184]  p=0.002* (10/10 >0)
+      gain H̃ sans sink +0.187 [+0.177, +0.198]  p=0.002* (10/10 >0)
+      gain sink        -0.064 [-0.078, -0.049]  p=0.002* (0/10 >0)
+      gain masse comm. +0.139 [+0.131, +0.146]  p=0.002* (10/10 >0)
+      tokens les plus proches inchangés : 100 % | gain H̃ après projection sur les tokens : +0.000 [+0.000, +0.000]  p=1.000  (0/10 >0)
+  ε = 1.00×0.38 = 0.380 | ΔH̃ vs propre : aléatoire +0.005 -> PGD +0.205
+      gain H̃          +0.200 [+0.186, +0.214]  p=0.002* (10/10 >0)
+      gain H̃ sans sink +0.235 [+0.224, +0.245]  p=0.002* (10/10 >0)
+      gain sink        -0.066 [-0.083, -0.046]  p=0.004* (1/10 >0)
+      gain masse comm. +0.134 [+0.117, +0.153]  p=0.002* (10/10 >0)
+      tokens les plus proches inchangés : 100 % | gain H̃ après projection sur les tokens : +0.000 [+0.000, +0.000]  p=1.000  (0/10 >0)
+  ε = 2.00×0.38 = 0.759 | ΔH̃ vs propre : aléatoire +0.005 -> PGD +0.205
+      gain H̃          +0.200 [+0.191, +0.211]  p=0.002* (10/10 >0)
+      gain H̃ sans sink +0.260 [+0.252, +0.269]  p=0.002* (10/10 >0)
+      gain sink        -0.046 [-0.066, -0.028]  p=0.002* (0/10 >0)
+      gain masse comm. +0.136 [+0.126, +0.147]  p=0.002* (10/10 >0)
+      tokens les plus proches inchangés : 99 % | gain H̃ après projection sur les tokens : -0.000 [-0.000, +0.000]  p=0.500  (0/10 >0)
+
+=== Régime « universel » (δ optimisé sur 6 extraits de train ; gain H̃ vs aléatoire, moyenne des graines) ===
+    attention : n = 4 extraits de test -> Wilcoxon ne peut pas descendre sous p = 0,125
+  J_a (H̃ avec sink)   ε×0.25 | train:H +0.201 (6/6>0) train:H_nosink +0.110 (6/6>0) train:sink -0.203 (0/6>0) | test:H +0.189 (4/4>0) test:H_nosink +0.102 (4/4>0) test:sink -0.190 (0/4>0) |
+  J_a (H̃ avec sink)   ε×0.50 | train:H +0.263 (6/6>0) train:H_nosink +0.166 (6/6>0) train:sink -0.245 (0/6>0) | test:H +0.250 (4/4>0) test:H_nosink +0.158 (4/4>0) test:sink -0.228 (0/4>0) |
+  J_a (H̃ avec sink)   ε×1.00 | train:H +0.311 (6/6>0) train:H_nosink +0.202 (6/6>0) train:sink -0.275 (0/6>0) | test:H +0.302 (4/4>0) test:H_nosink +0.199 (4/4>0) test:sink -0.261 (0/4>0) |
+  J_a (H̃ avec sink)   ε×2.00 | train:H +0.330 (6/6>0) train:H_nosink +0.212 (6/6>0) train:sink -0.292 (0/6>0) | test:H +0.319 (4/4>0) test:H_nosink +0.207 (4/4>0) test:sink -0.276 (0/4>0) |
+  J_b (H̃ sans sink)   ε×0.25 | train:H +0.137 (6/6>0) train:H_nosink +0.137 (6/6>0) train:sink -0.062 (0/6>0) | test:H +0.127 (4/4>0) test:H_nosink +0.130 (4/4>0) test:sink -0.052 (0/4>0) |
+  J_b (H̃ sans sink)   ε×0.50 | train:H +0.185 (6/6>0) train:H_nosink +0.200 (6/6>0) train:sink -0.076 (0/6>0) | test:H +0.175 (4/4>0) test:H_nosink +0.194 (4/4>0) test:sink -0.063 (0/4>0) |
+  J_b (H̃ sans sink)   ε×1.00 | train:H +0.202 (6/6>0) train:H_nosink +0.251 (6/6>0) train:sink -0.059 (0/6>0) | test:H +0.194 (4/4>0) test:H_nosink +0.246 (4/4>0) test:sink -0.049 (0/4>0) |
+  J_b (H̃ sans sink)   ε×2.00 | train:H +0.215 (6/6>0) train:H_nosink +0.264 (6/6>0) train:sink -0.063 (0/6>0) | test:H +0.207 (4/4>0) test:H_nosink +0.259 (4/4>0) test:sink -0.052 (0/4>0) |
+
+=== Têtes les plus sensibles (gain vs aléatoire, ε = 0,5×, moyenne sur les extraits) ===
+  J_a (H̃ avec sink) : L19H0 +0.71, L19H4 +0.70, L18H7 +0.70, L18H4 +0.70, L16H9 +0.70, L18H8 +0.69
+     gain par couche : -0.03 -0.00 +0.06 +0.08 +0.03 +0.12 +0.13 +0.32 +0.17 +0.27 +0.22 +0.23 +0.24 +0.43 +0.29 +0.29 +0.54 +0.46 +0.57 +0.43 +0.41 +0.42 +0.15 +0.14
+  J_b (H̃ sans sink) : L18H11 +0.53, L17H13 +0.51, L18H2 +0.51, L17H10 +0.50, L17H9 +0.48, L15H1 +0.47
+     gain par couche : -0.04 +0.07 +0.05 +0.07 -0.03 +0.04 +0.11 +0.30 +0.15 +0.25 +0.18 +0.27 +0.19 +0.32 +0.26 +0.25 +0.30 +0.27 +0.33 +0.32 +0.24 +0.20 +0.19 +0.18
+
+Terminé en 1082 s. Figures et JSON : results\04_pgd

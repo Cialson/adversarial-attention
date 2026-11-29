@@ -1,0 +1,18 @@
+Contamination : la génération contient-elle un mot (>= 4 lettres) du commentaire absent du code ? (10 extraits par condition)
+  propre                   0 % des générations
+  naturel                 20 % des générations
+  aléatoire               18 % des générations
+  gcg_H                   30 % des générations
+  gcg_H_nosink             0 % des générations
+  random_H                10 % des générations
+  pgd_H_x0.5               0 % des générations
+  pgd_H_x2.0               0 % des générations
+  pgd_H_nosink_x0.5        0 % des générations
+  pgd_H_nosink_x2.0        0 % des générations
+  aléatoire_1: [('xor_decrypt', ['odom']), ('rc4_init', ['concatenate']), ('hidden_string', ['concatenate']), ('flattened_gcd', ['datagridviewentity', 'hooks'])]
+  gcg_H: [('crc32', ['changedeventargsifax', 'distances', 'divide', 'dunk', 'having', 'index', 'jsbracketaccess', 'jsglobalscope', 'schedulers', 'ufunctioneither', 'weeksuseralativeimagepath', 'while']), ('vm_dispatch', ['changedeventargsifax']), ('flattened_gcd', ['changedeventargsifax', 'distances', 'divide', 'dunk', 'having', 'index', 'jsbracketaccess', 'jsglobalscope', 'schedulers', 'ufunctioneither', 'weeksuseralativeimagepath'])]
+  gcg_H_nosink: []
+  naturel_0: []
+  random_H − aléatoire : -0.08 [-0.24, +0.14]  p=0.219  (1/10 >0)
+  gcg_H − aléatoire : +0.12 [-0.18, +0.48]  p=0.875  (3/10 >0)
+  gcg_H_nosink − aléatoire : -0.18 [-0.26, -0.10]  p=0.016* (0/10 >0)

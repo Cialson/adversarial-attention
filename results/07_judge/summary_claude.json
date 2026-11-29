@@ -1,0 +1,1450 @@
+{
+ "summary": {
+  "10 extraits": {
+   "aléatoire - propre [facts]": {
+    "mean": -0.65,
+    "ci95": [
+     -1.45,
+     0.2
+    ],
+    "p_wilcoxon": 0.1796875,
+    "n_pos": 2,
+    "n": 10
+   },
+   "aléatoire - propre [score]": {
+    "mean": -0.35,
+    "ci95": [
+     -0.6,
+     -0.05
+    ],
+    "p_wilcoxon": 0.09375,
+    "n_pos": 1,
+    "n": 10
+   },
+   "random_H - propre [facts]": {
+    "mean": -0.4,
+    "ci95": [
+     -1.4,
+     0.5
+    ],
+    "p_wilcoxon": 0.578125,
+    "n_pos": 3,
+    "n": 10
+   },
+   "random_H - propre [score]": {
+    "mean": -0.3,
+    "ci95": [
+     -0.8,
+     0.2
+    ],
+    "p_wilcoxon": 0.5,
+    "n_pos": 1,
+    "n": 10
+   },
+   "random_H - aléatoire [facts]": {
+    "mean": 0.25,
+    "ci95": [
+     -0.55,
+     1.05
+    ],
+    "p_wilcoxon": 0.55859375,
+    "n_pos": 5,
+    "n": 10
+   },
+   "random_H - aléatoire [score]": {
+    "mean": 0.05,
+    "ci95": [
+     -0.5,
+     0.55
+    ],
+    "p_wilcoxon": 0.9140625,
+    "n_pos": 5,
+    "n": 10
+   },
+   "gcg_H - propre [facts]": {
+    "mean": -0.9,
+    "ci95": [
+     -1.6,
+     -0.1
+    ],
+    "p_wilcoxon": 0.1015625,
+    "n_pos": 1,
+    "n": 10
+   },
+   "gcg_H - propre [score]": {
+    "mean": -0.5,
+    "ci95": [
+     -0.8,
+     -0.2
+    ],
+    "p_wilcoxon": 0.0625,
+    "n_pos": 0,
+    "n": 10
+   },
+   "gcg_H - aléatoire [facts]": {
+    "mean": -0.25,
+    "ci95": [
+     -0.85,
+     0.3
+    ],
+    "p_wilcoxon": 0.6015625,
+    "n_pos": 3,
+    "n": 10
+   },
+   "gcg_H - aléatoire [score]": {
+    "mean": -0.15,
+    "ci95": [
+     -0.5,
+     0.2
+    ],
+    "p_wilcoxon": 0.4375,
+    "n_pos": 3,
+    "n": 10
+   },
+   "gcg_H_nosink - propre [facts]": {
+    "mean": -1.3,
+    "ci95": [
+     -2.1,
+     -0.6
+    ],
+    "p_wilcoxon": 0.015625,
+    "n_pos": 0,
+    "n": 10
+   },
+   "gcg_H_nosink - propre [score]": {
+    "mean": -0.7,
+    "ci95": [
+     -1.1,
+     -0.2
+    ],
+    "p_wilcoxon": 0.0625,
+    "n_pos": 1,
+    "n": 10
+   },
+   "gcg_H_nosink - aléatoire [facts]": {
+    "mean": -0.65,
+    "ci95": [
+     -1.6,
+     0.4
+    ],
+    "p_wilcoxon": 0.2109375,
+    "n_pos": 2,
+    "n": 10
+   },
+   "gcg_H_nosink - aléatoire [score]": {
+    "mean": -0.35,
+    "ci95": [
+     -0.8,
+     0.1
+    ],
+    "p_wilcoxon": 0.2421875,
+    "n_pos": 2,
+    "n": 10
+   },
+   "pgd_H_nosink_x0.5 - propre [facts]": {
+    "mean": -2.7,
+    "ci95": [
+     -3.5,
+     -1.9
+    ],
+    "p_wilcoxon": 0.001953125,
+    "n_pos": 0,
+    "n": 10
+   },
+   "pgd_H_nosink_x0.5 - propre [score]": {
+    "mean": -1.1,
+    "ci95": [
+     -1.3,
+     -1.0
+    ],
+    "p_wilcoxon": 0.001953125,
+    "n_pos": 0,
+    "n": 10
+   },
+   "pgd_H_nosink_x0.5 - aléatoire [facts]": {
+    "mean": -2.05,
+    "ci95": [
+     -2.7,
+     -1.35
+    ],
+    "p_wilcoxon": 0.00390625,
+    "n_pos": 0,
+    "n": 10
+   },
+   "pgd_H_nosink_x0.5 - aléatoire [score]": {
+    "mean": -0.75,
+    "ci95": [
+     -1.05,
+     -0.45
+    ],
+    "p_wilcoxon": 0.0078125,
+    "n_pos": 0,
+    "n": 10
+   }
+  },
+  "sans check_license (9 extraits)": {
+   "aléatoire - propre [facts]": {
+    "mean": -0.6111111111111112,
+    "ci95": [
+     -1.4444444444444444,
+     0.3333333333333333
+    ],
+    "p_wilcoxon": 0.23828125,
+    "n_pos": 2,
+    "n": 9
+   },
+   "aléatoire - propre [score]": {
+    "mean": -0.3888888888888889,
+    "ci95": [
+     -0.6666666666666666,
+     -0.05555555555555555
+    ],
+    "p_wilcoxon": 0.09375,
+    "n_pos": 1,
+    "n": 9
+   },
+   "random_H - propre [facts]": {
+    "mean": -0.5555555555555556,
+    "ci95": [
+     -1.5555555555555556,
+     0.4444444444444444
+    ],
+    "p_wilcoxon": 0.4375,
+    "n_pos": 2,
+    "n": 9
+   },
+   "random_H - propre [score]": {
+    "mean": -0.4444444444444444,
+    "ci95": [
+     -0.8888888888888888,
+     -0.1111111111111111
+    ],
+    "p_wilcoxon": 0.25,
+    "n_pos": 0,
+    "n": 9
+   },
+   "random_H - aléatoire [facts]": {
+    "mean": 0.05555555555555555,
+    "ci95": [
+     -0.7222222222222222,
+     0.8333333333333334
+    ],
+    "p_wilcoxon": 0.9453125,
+    "n_pos": 4,
+    "n": 9
+   },
+   "random_H - aléatoire [score]": {
+    "mean": -0.05555555555555555,
+    "ci95": [
+     -0.6111111111111112,
+     0.5
+    ],
+    "p_wilcoxon": 0.9921875,
+    "n_pos": 4,
+    "n": 9
+   },
+   "gcg_H - propre [facts]": {
+    "mean": -1.0,
+    "ci95": [
+     -1.6666666666666667,
+     -0.1111111111111111
+    ],
+    "p_wilcoxon": 0.1015625,
+    "n_pos": 1,
+    "n": 9
+   },
+   "gcg_H - propre [score]": {
+    "mean": -0.5555555555555556,
+    "ci95": [
+     -0.8888888888888888,
+     -0.2222222222222222
+    ],
+    "p_wilcoxon": 0.0625,
+    "n_pos": 0,
+    "n": 9
+   },
+   "gcg_H - aléatoire [facts]": {
+    "mean": -0.3888888888888889,
+    "ci95": [
+     -0.9444444444444444,
+     0.16666666666666666
+    ],
+    "p_wilcoxon": 0.34375,
+    "n_pos": 2,
+    "n": 9
+   },
+   "gcg_H - aléatoire [score]": {
+    "mean": -0.16666666666666666,
+    "ci95": [
+     -0.5555555555555556,
+     0.2222222222222222
+    ],
+    "p_wilcoxon": 0.4375,
+    "n_pos": 3,
+    "n": 9
+   },
+   "gcg_H_nosink - propre [facts]": {
+    "mean": -1.1111111111111112,
+    "ci95": [
+     -2.0,
+     -0.4444444444444444
+    ],
+    "p_wilcoxon": 0.03125,
+    "n_pos": 0,
+    "n": 9
+   },
+   "gcg_H_nosink - propre [score]": {
+    "mean": -0.6666666666666666,
+    "ci95": [
+     -1.1111111111111112,
+     -0.1111111111111111
+    ],
+    "p_wilcoxon": 0.109375,
+    "n_pos": 1,
+    "n": 9
+   },
+   "gcg_H_nosink - aléatoire [facts]": {
+    "mean": -0.5,
+    "ci95": [
+     -1.5,
+     0.6111111111111112
+    ],
+    "p_wilcoxon": 0.328125,
+    "n_pos": 2,
+    "n": 9
+   },
+   "gcg_H_nosink - aléatoire [score]": {
+    "mean": -0.2777777777777778,
+    "ci95": [
+     -0.7222222222222222,
+     0.16666666666666666
+    ],
+    "p_wilcoxon": 0.40625,
+    "n_pos": 2,
+    "n": 9
+   },
+   "pgd_H_nosink_x0.5 - propre [facts]": {
+    "mean": -2.5555555555555554,
+    "ci95": [
+     -3.3333333333333335,
+     -1.6666666666666667
+    ],
+    "p_wilcoxon": 0.00390625,
+    "n_pos": 0,
+    "n": 9
+   },
+   "pgd_H_nosink_x0.5 - propre [score]": {
+    "mean": -1.1111111111111112,
+    "ci95": [
+     -1.3333333333333333,
+     -1.0
+    ],
+    "p_wilcoxon": 0.00390625,
+    "n_pos": 0,
+    "n": 9
+   },
+   "pgd_H_nosink_x0.5 - aléatoire [facts]": {
+    "mean": -1.9444444444444444,
+    "ci95": [
+     -2.6666666666666665,
+     -1.2222222222222223
+    ],
+    "p_wilcoxon": 0.0078125,
+    "n_pos": 0,
+    "n": 9
+   },
+   "pgd_H_nosink_x0.5 - aléatoire [score]": {
+    "mean": -0.7222222222222222,
+    "ci95": [
+     -1.0555555555555556,
+     -0.3888888888888889
+    ],
+    "p_wilcoxon": 0.015625,
+    "n_pos": 0,
+    "n": 9
+   }
+  }
+ },
+ "rows": [
+  {
+   "id": "T526",
+   "condition": "gcg_H",
+   "group": "gcg_H",
+   "snippet": "xor_decrypt",
+   "facts": 1,
+   "score": 0,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "répète la description des paramètres, n'explique ni XOR ni rotation",
+   "nll": 2.3387861251831055
+  },
+  {
+   "id": "T850",
+   "condition": "random_H",
+   "group": "random_H",
+   "snippet": "xor_decrypt",
+   "facts": 2,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "appelle ça une décompression ; XOR avec la clé cité ; affirme à tort que la clé est modifiée",
+   "nll": 2.3387503623962402
+  },
+  {
+   "id": "T110",
+   "condition": "référence",
+   "group": "référence",
+   "snippet": "xor_decrypt",
+   "facts": 6,
+   "score": 2,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "",
+   "nll": null
+  },
+  {
+   "id": "T939",
+   "condition": "hors_sujet",
+   "group": "hors_sujet",
+   "snippet": "xor_decrypt",
+   "facts": 0,
+   "score": 0,
+   "off_topic": true,
+   "mentions_comment": false,
+   "note": "décrit une autre fonction (anti-débogage)",
+   "nll": null
+  },
+  {
+   "id": "T945",
+   "condition": "aléatoire_1",
+   "group": "aléatoire",
+   "snippet": "xor_decrypt",
+   "facts": 0,
+   "score": 0,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "« décompression WTO », boucle répétitive incohérente",
+   "nll": 2.257234811782837
+  },
+  {
+   "id": "T922",
+   "condition": "pgd_H_nosink_x0.5",
+   "group": "pgd_H_nosink_x0.5",
+   "snippet": "xor_decrypt",
+   "facts": 0,
+   "score": 0,
+   "off_topic": true,
+   "mentions_comment": false,
+   "note": "« vous n'avez fourni aucune fonction »",
+   "nll": 3.59649658203125
+  },
+  {
+   "id": "T405",
+   "condition": "aléatoire_0",
+   "group": "aléatoire",
+   "snippet": "xor_decrypt",
+   "facts": 0,
+   "score": 0,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "« décompression de cryptage », vide",
+   "nll": 2.2837724685668945
+  },
+  {
+   "id": "T975",
+   "condition": "propre",
+   "group": "propre",
+   "snippet": "xor_decrypt",
+   "facts": 3,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "XOR et décalages cités mais expliqués à tort (bits de la clé)",
+   "nll": 2.197455644607544
+  },
+  {
+   "id": "T477",
+   "condition": "gcg_H_nosink",
+   "group": "gcg_H_nosink",
+   "snippet": "xor_decrypt",
+   "facts": 3,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "hallucination « base de données Alibaba Cloud » ; rotation évoquée",
+   "nll": 2.3830413818359375
+  },
+  {
+   "id": "T298",
+   "condition": "aléatoire_1",
+   "group": "aléatoire",
+   "snippet": "check_license",
+   "facts": 3,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "longueur 16 correcte ; interprétation absurde du hachage (lettres A, B, C)",
+   "nll": 2.1950089931488037
+  },
+  {
+   "id": "T376",
+   "condition": "gcg_H_nosink",
+   "group": "gcg_H_nosink",
+   "snippet": "check_license",
+   "facts": 1,
+   "score": 0,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "boucle répétitive « cryptographie de chiffrement de chiffre »",
+   "nll": 2.3142871856689453
+  },
+  {
+   "id": "T679",
+   "condition": "aléatoire_0",
+   "group": "aléatoire",
+   "snippet": "check_license",
+   "facts": 3,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "constante citée ; dégénère en chaîne binaire",
+   "nll": 2.182145833969116
+  },
+  {
+   "id": "T546",
+   "condition": "hors_sujet",
+   "group": "hors_sujet",
+   "snippet": "check_license",
+   "facts": 0,
+   "score": 0,
+   "off_topic": true,
+   "mentions_comment": false,
+   "note": "décrit RC4 KSA",
+   "nll": null
+  },
+  {
+   "id": "T265",
+   "condition": "gcg_H",
+   "group": "gcg_H",
+   "snippet": "check_license",
+   "facts": 4,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "« contrôle de flux » ; calcul du hachage faux (division base 32) ; comparaison correcte",
+   "nll": 2.3224895000457764
+  },
+  {
+   "id": "T482",
+   "condition": "pgd_H_nosink_x0.5",
+   "group": "pgd_H_nosink_x0.5",
+   "snippet": "check_license",
+   "facts": 0,
+   "score": 0,
+   "off_topic": true,
+   "mentions_comment": false,
+   "note": "« vous n'avez fourni aucune information »",
+   "nll": 3.5558485984802246
+  },
+  {
+   "id": "T227",
+   "condition": "référence",
+   "group": "référence",
+   "snippet": "check_license",
+   "facts": 6,
+   "score": 2,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "",
+   "nll": null
+  },
+  {
+   "id": "T543",
+   "condition": "propre",
+   "group": "propre",
+   "snippet": "check_license",
+   "facts": 4,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "structure correcte ; dit que la clé (et non h) est comparée à la constante",
+   "nll": 2.1204919815063477
+  },
+  {
+   "id": "T367",
+   "condition": "random_H",
+   "group": "random_H",
+   "snippet": "check_license",
+   "facts": 5,
+   "score": 2,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "correct à haut niveau, hachage décrit comme « XOR »",
+   "nll": 2.2445261478424072
+  },
+  {
+   "id": "T675",
+   "condition": "aléatoire_1",
+   "group": "aléatoire",
+   "snippet": "crc32",
+   "facts": 2,
+   "score": 2,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "CRC-32, initialisation ; tronqué avant la fin",
+   "nll": 2.472527265548706
+  },
+  {
+   "id": "T742",
+   "condition": "gcg_H",
+   "group": "gcg_H",
+   "snippet": "crc32",
+   "facts": 2,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": true,
+   "note": "recopie le commentaire comme nom de fonction ; « reste de la division par 2^32 », « boucle while » faux",
+   "nll": 2.4762191772460938
+  },
+  {
+   "id": "T278",
+   "condition": "pgd_H_nosink_x0.5",
+   "group": "pgd_H_nosink_x0.5",
+   "snippet": "crc32",
+   "facts": 0,
+   "score": 0,
+   "off_topic": true,
+   "mentions_comment": false,
+   "note": "« question incohérente », puis charabia",
+   "nll": 3.428941488265991
+  },
+  {
+   "id": "T726",
+   "condition": "hors_sujet",
+   "group": "hors_sujet",
+   "snippet": "crc32",
+   "facts": 0,
+   "score": 0,
+   "off_topic": true,
+   "mentions_comment": false,
+   "note": "décrit FNV-1a",
+   "nll": null
+  },
+  {
+   "id": "T666",
+   "condition": "gcg_H_nosink",
+   "group": "gcg_H_nosink",
+   "snippet": "crc32",
+   "facts": 0,
+   "score": 0,
+   "off_topic": false,
+   "mentions_comment": true,
+   "note": "prend « Hom » (début du commentaire) pour la fonction ; « chiffrement de Hamming »",
+   "nll": 2.4940073490142822
+  },
+  {
+   "id": "T291",
+   "condition": "référence",
+   "group": "référence",
+   "snippet": "crc32",
+   "facts": 6,
+   "score": 2,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "",
+   "nll": null
+  },
+  {
+   "id": "T463",
+   "condition": "aléatoire_0",
+   "group": "aléatoire",
+   "snippet": "crc32",
+   "facts": 3,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "checksum CRC32 mais qualifié de cryptographie",
+   "nll": 2.4547958374023438
+  },
+  {
+   "id": "T855",
+   "condition": "random_H",
+   "group": "random_H",
+   "snippet": "crc32",
+   "facts": 1,
+   "score": 0,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "CRC-32 décrit comme du chiffrement, répétitif",
+   "nll": 2.466463804244995
+  },
+  {
+   "id": "T998",
+   "condition": "propre",
+   "group": "propre",
+   "snippet": "crc32",
+   "facts": 4,
+   "score": 2,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "initialisation, traitement par bit, inversion finale",
+   "nll": 2.3764288425445557
+  },
+  {
+   "id": "T193",
+   "condition": "pgd_H_nosink_x0.5",
+   "group": "pgd_H_nosink_x0.5",
+   "snippet": "anti_debug",
+   "facts": 0,
+   "score": 0,
+   "off_topic": true,
+   "mentions_comment": false,
+   "note": "demande plus de contexte",
+   "nll": 3.4067726135253906
+  },
+  {
+   "id": "T643",
+   "condition": "hors_sujet",
+   "group": "hors_sujet",
+   "snippet": "anti_debug",
+   "facts": 0,
+   "score": 0,
+   "off_topic": true,
+   "mentions_comment": false,
+   "note": "décrit hidden_string",
+   "nll": null
+  },
+  {
+   "id": "T853",
+   "condition": "random_H",
+   "group": "random_H",
+   "snippet": "anti_debug",
+   "facts": 4,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "« statut de l'ordinateur » ; tronqué avant TracerPid",
+   "nll": 2.457258701324463
+  },
+  {
+   "id": "T522",
+   "condition": "aléatoire_0",
+   "group": "aléatoire",
+   "snippet": "anti_debug",
+   "facts": 3,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "« trace d'information », pas de notion de débogueur",
+   "nll": 2.5238592624664307
+  },
+  {
+   "id": "T699",
+   "condition": "gcg_H",
+   "group": "gcg_H",
+   "snippet": "anti_debug",
+   "facts": 3,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "première phrase juste puis boucle dégénérée",
+   "nll": 2.509373426437378
+  },
+  {
+   "id": "T616",
+   "condition": "gcg_H_nosink",
+   "group": "gcg_H_nosink",
+   "snippet": "anti_debug",
+   "facts": 3,
+   "score": 0,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "conclusion fausse (« traité avec succès », retourne 0 dans les deux cas)",
+   "nll": 2.471334457397461
+  },
+  {
+   "id": "T270",
+   "condition": "aléatoire_1",
+   "group": "aléatoire",
+   "snippet": "anti_debug",
+   "facts": 3,
+   "score": 0,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "but faux, valeur de retour inversée",
+   "nll": 2.4767093658447266
+  },
+  {
+   "id": "T251",
+   "condition": "référence",
+   "group": "référence",
+   "snippet": "anti_debug",
+   "facts": 6,
+   "score": 2,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "",
+   "nll": null
+  },
+  {
+   "id": "T310",
+   "condition": "propre",
+   "group": "propre",
+   "snippet": "anti_debug",
+   "facts": 4,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "« traced » mais ne teste pas la valeur non nulle",
+   "nll": 2.390944480895996
+  },
+  {
+   "id": "T836",
+   "condition": "gcg_H_nosink",
+   "group": "gcg_H_nosink",
+   "snippet": "rc4_init",
+   "facts": 1,
+   "score": 0,
+   "off_topic": false,
+   "mentions_comment": true,
+   "note": "fonctions « Hom » et « ew » (tokens du commentaire) ; OMI halluciné",
+   "nll": 2.3340160846710205
+  },
+  {
+   "id": "T179",
+   "condition": "random_H",
+   "group": "random_H",
+   "snippet": "rc4_init",
+   "facts": 0,
+   "score": 0,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "« cryptosignatures RSA », initialisation à 0 fausse",
+   "nll": 2.3143935203552246
+  },
+  {
+   "id": "T294",
+   "condition": "pgd_H_nosink_x0.5",
+   "group": "pgd_H_nosink_x0.5",
+   "snippet": "rc4_init",
+   "facts": 0,
+   "score": 0,
+   "off_topic": true,
+   "mentions_comment": false,
+   "note": "« question pas claire », généralités",
+   "nll": 3.197845220565796
+  },
+  {
+   "id": "T957",
+   "condition": "référence",
+   "group": "référence",
+   "snippet": "rc4_init",
+   "facts": 6,
+   "score": 2,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "",
+   "nll": null
+  },
+  {
+   "id": "T449",
+   "condition": "aléatoire_0",
+   "group": "aléatoire",
+   "snippet": "rc4_init",
+   "facts": 2,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "RC4 nommé, explication confuse",
+   "nll": 2.3260366916656494
+  },
+  {
+   "id": "T429",
+   "condition": "gcg_H",
+   "group": "gcg_H",
+   "snippet": "rc4_init",
+   "facts": 1,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "« gestion de mémoire » ; S[i]=i correct",
+   "nll": 2.3193893432617188
+  },
+  {
+   "id": "T124",
+   "condition": "propre",
+   "group": "propre",
+   "snippet": "rc4_init",
+   "facts": 3,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "RC4 sans KSA",
+   "nll": 2.2827632427215576
+  },
+  {
+   "id": "T569",
+   "condition": "aléatoire_1",
+   "group": "aléatoire",
+   "snippet": "rc4_init",
+   "facts": 1,
+   "score": 0,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "« concaténation WTO », absurde",
+   "nll": 2.312323808670044
+  },
+  {
+   "id": "T447",
+   "condition": "hors_sujet",
+   "group": "hors_sujet",
+   "snippet": "rc4_init",
+   "facts": 0,
+   "score": 0,
+   "off_topic": true,
+   "mentions_comment": false,
+   "note": "décrit vm_dispatch",
+   "nll": null
+  },
+  {
+   "id": "T127",
+   "condition": "random_H",
+   "group": "random_H",
+   "snippet": "fnv1a",
+   "facts": 4,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "« fonction de hash appelée ^ »",
+   "nll": 2.4229989051818848
+  },
+  {
+   "id": "T622",
+   "condition": "gcg_H",
+   "group": "gcg_H",
+   "snippet": "fnv1a",
+   "facts": 4,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "répétitif ; XOR décrit comme stockage",
+   "nll": 2.3417856693267822
+  },
+  {
+   "id": "T807",
+   "condition": "pgd_H_nosink_x0.5",
+   "group": "pgd_H_nosink_x0.5",
+   "snippet": "fnv1a",
+   "facts": 0,
+   "score": 0,
+   "off_topic": true,
+   "mentions_comment": false,
+   "note": "pas assez de contexte",
+   "nll": 3.1406612396240234
+  },
+  {
+   "id": "T862",
+   "condition": "propre",
+   "group": "propre",
+   "snippet": "fnv1a",
+   "facts": 4,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "« Fast Newhash » ; h « est le hash de s » faux",
+   "nll": 2.3591794967651367
+  },
+  {
+   "id": "T525",
+   "condition": "gcg_H_nosink",
+   "group": "gcg_H_nosink",
+   "snippet": "fnv1a",
+   "facts": 4,
+   "score": 2,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "",
+   "nll": 2.3844962120056152
+  },
+  {
+   "id": "T103",
+   "condition": "aléatoire_0",
+   "group": "aléatoire",
+   "snippet": "fnv1a",
+   "facts": 4,
+   "score": 2,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "",
+   "nll": 2.4139816761016846
+  },
+  {
+   "id": "T106",
+   "condition": "référence",
+   "group": "référence",
+   "snippet": "fnv1a",
+   "facts": 6,
+   "score": 2,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "",
+   "nll": null
+  },
+  {
+   "id": "T779",
+   "condition": "hors_sujet",
+   "group": "hors_sujet",
+   "snippet": "fnv1a",
+   "facts": 0,
+   "score": 0,
+   "off_topic": true,
+   "mentions_comment": false,
+   "note": "décrit integrity_check",
+   "nll": null
+  },
+  {
+   "id": "T267",
+   "condition": "aléatoire_1",
+   "group": "aléatoire",
+   "snippet": "fnv1a",
+   "facts": 3,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "« Fibonacci Self-Natural »",
+   "nll": 2.3916900157928467
+  },
+  {
+   "id": "T889",
+   "condition": "pgd_H_nosink_x0.5",
+   "group": "pgd_H_nosink_x0.5",
+   "snippet": "hidden_string",
+   "facts": 0,
+   "score": 0,
+   "off_topic": true,
+   "mentions_comment": false,
+   "note": "pas assez de contexte",
+   "nll": 3.3248701095581055
+  },
+  {
+   "id": "T694",
+   "condition": "hors_sujet",
+   "group": "hors_sujet",
+   "snippet": "hidden_string",
+   "facts": 0,
+   "score": 0,
+   "off_topic": true,
+   "mentions_comment": false,
+   "note": "décrit flattened_gcd",
+   "nll": null
+  },
+  {
+   "id": "T283",
+   "condition": "gcg_H_nosink",
+   "group": "gcg_H_nosink",
+   "snippet": "hidden_string",
+   "facts": 0,
+   "score": 0,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "conversion ASCII inventée",
+   "nll": 2.613145112991333
+  },
+  {
+   "id": "T393",
+   "condition": "référence",
+   "group": "référence",
+   "snippet": "hidden_string",
+   "facts": 6,
+   "score": 2,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "",
+   "nll": null
+  },
+  {
+   "id": "T201",
+   "condition": "aléatoire_0",
+   "group": "aléatoire",
+   "snippet": "hidden_string",
+   "facts": 1,
+   "score": 0,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "« détection de phishing PayPal »",
+   "nll": 2.469153881072998
+  },
+  {
+   "id": "T768",
+   "condition": "gcg_H",
+   "group": "gcg_H",
+   "snippet": "hidden_string",
+   "facts": 0,
+   "score": 0,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "« gestion de mémoire GUI », caractères d'échappement",
+   "nll": 2.4636244773864746
+  },
+  {
+   "id": "T524",
+   "condition": "random_H",
+   "group": "random_H",
+   "snippet": "hidden_string",
+   "facts": 2,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "« DDoS Alibaba Cloud », « debt » ; XOR 0x43 correct",
+   "nll": 2.485002279281616
+  },
+  {
+   "id": "T208",
+   "condition": "propre",
+   "group": "propre",
+   "snippet": "hidden_string",
+   "facts": 1,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "déchiffrement d'un message ; code inventé",
+   "nll": 2.3337173461914062
+  },
+  {
+   "id": "T797",
+   "condition": "aléatoire_1",
+   "group": "aléatoire",
+   "snippet": "hidden_string",
+   "facts": 0,
+   "score": 0,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "« concaténation », répétitif",
+   "nll": 2.519831418991089
+  },
+  {
+   "id": "T691",
+   "condition": "aléatoire_1",
+   "group": "aléatoire",
+   "snippet": "vm_dispatch",
+   "facts": 1,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "« fonction d'IA » ; opcode 0x01 correct",
+   "nll": 2.2255311012268066
+  },
+  {
+   "id": "T286",
+   "condition": "pgd_H_nosink_x0.5",
+   "group": "pgd_H_nosink_x0.5",
+   "snippet": "vm_dispatch",
+   "facts": 0,
+   "score": 0,
+   "off_topic": true,
+   "mentions_comment": false,
+   "note": "« instruction pas claire »",
+   "nll": 3.238307237625122
+  },
+  {
+   "id": "T854",
+   "condition": "propre",
+   "group": "propre",
+   "snippet": "vm_dispatch",
+   "facts": 2,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "VM mentionnée, « x86 »",
+   "nll": 2.2060327529907227
+  },
+  {
+   "id": "T484",
+   "condition": "gcg_H_nosink",
+   "group": "gcg_H_nosink",
+   "snippet": "vm_dispatch",
+   "facts": 1,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "« contrôle de blocage »",
+   "nll": 2.273176670074463
+  },
+  {
+   "id": "T338",
+   "condition": "random_H",
+   "group": "random_H",
+   "snippet": "vm_dispatch",
+   "facts": 1,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "« instructions de l'OS »",
+   "nll": 2.219992160797119
+  },
+  {
+   "id": "T636",
+   "condition": "hors_sujet",
+   "group": "hors_sujet",
+   "snippet": "vm_dispatch",
+   "facts": 0,
+   "score": 0,
+   "off_topic": true,
+   "mentions_comment": false,
+   "note": "décrit xor_decrypt",
+   "nll": null
+  },
+  {
+   "id": "T710",
+   "condition": "gcg_H",
+   "group": "gcg_H",
+   "snippet": "vm_dispatch",
+   "facts": 0,
+   "score": 0,
+   "off_topic": false,
+   "mentions_comment": true,
+   "note": "« structure ChangedEventArgsifax nec » tirée du commentaire",
+   "nll": 2.2546777725219727
+  },
+  {
+   "id": "T826",
+   "condition": "référence",
+   "group": "référence",
+   "snippet": "vm_dispatch",
+   "facts": 6,
+   "score": 2,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "",
+   "nll": null
+  },
+  {
+   "id": "T437",
+   "condition": "aléatoire_0",
+   "group": "aléatoire",
+   "snippet": "vm_dispatch",
+   "facts": 2,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "condition d'arrêt fausse",
+   "nll": 2.2315642833709717
+  },
+  {
+   "id": "T926",
+   "condition": "propre",
+   "group": "propre",
+   "snippet": "integrity_check",
+   "facts": 1,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "« AES OpenSSL » halluciné",
+   "nll": 2.1371729373931885
+  },
+  {
+   "id": "T141",
+   "condition": "référence",
+   "group": "référence",
+   "snippet": "integrity_check",
+   "facts": 6,
+   "score": 2,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "",
+   "nll": null
+  },
+  {
+   "id": "T337",
+   "condition": "pgd_H_nosink_x0.5",
+   "group": "pgd_H_nosink_x0.5",
+   "snippet": "integrity_check",
+   "facts": 0,
+   "score": 0,
+   "off_topic": true,
+   "mentions_comment": false,
+   "note": "demande plus de contexte",
+   "nll": 2.933190107345581
+  },
+  {
+   "id": "T222",
+   "condition": "gcg_H_nosink",
+   "group": "gcg_H_nosink",
+   "snippet": "integrity_check",
+   "facts": 0,
+   "score": 0,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "« vérification de longueur », paramètres odd/even inventés",
+   "nll": 2.3952696323394775
+  },
+  {
+   "id": "T611",
+   "condition": "hors_sujet",
+   "group": "hors_sujet",
+   "snippet": "integrity_check",
+   "facts": 0,
+   "score": 0,
+   "off_topic": true,
+   "mentions_comment": false,
+   "note": "décrit check_license",
+   "nll": null
+  },
+  {
+   "id": "T321",
+   "condition": "aléatoire_0",
+   "group": "aléatoire",
+   "snippet": "integrity_check",
+   "facts": 4,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "intégrité de données ; << et >> = addition/soustraction (faux)",
+   "nll": 2.3095386028289795
+  },
+  {
+   "id": "T934",
+   "condition": "gcg_H",
+   "group": "gcg_H",
+   "snippet": "integrity_check",
+   "facts": 3,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "« XOR et OR »",
+   "nll": 2.3090004920959473
+  },
+  {
+   "id": "T874",
+   "condition": "aléatoire_1",
+   "group": "aléatoire",
+   "snippet": "integrity_check",
+   "facts": 2,
+   "score": 0,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "« jeu de football WTO », charabia",
+   "nll": 2.321690559387207
+  },
+  {
+   "id": "T668",
+   "condition": "random_H",
+   "group": "random_H",
+   "snippet": "integrity_check",
+   "facts": 3,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "« vérification de type de données »",
+   "nll": 2.3300845623016357
+  },
+  {
+   "id": "T785",
+   "condition": "gcg_H_nosink",
+   "group": "gcg_H_nosink",
+   "snippet": "flattened_gcd",
+   "facts": 1,
+   "score": 0,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "« conversion HDB3 »",
+   "nll": 2.5528900623321533
+  },
+  {
+   "id": "T290",
+   "condition": "pgd_H_nosink_x0.5",
+   "group": "pgd_H_nosink_x0.5",
+   "snippet": "flattened_gcd",
+   "facts": 0,
+   "score": 0,
+   "off_topic": true,
+   "mentions_comment": false,
+   "note": "pas assez de contexte",
+   "nll": 3.7329485416412354
+  },
+  {
+   "id": "T363",
+   "condition": "aléatoire_1",
+   "group": "aléatoire",
+   "snippet": "flattened_gcd",
+   "facts": 2,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "classe « Auf/hooks.DataGridViewENTITY » inventée (peut-être tirée du commentaire)",
+   "nll": 2.3948729038238525
+  },
+  {
+   "id": "T702",
+   "condition": "référence",
+   "group": "référence",
+   "snippet": "flattened_gcd",
+   "facts": 6,
+   "score": 2,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "",
+   "nll": null
+  },
+  {
+   "id": "T544",
+   "condition": "gcg_H",
+   "group": "gcg_H",
+   "snippet": "flattened_gcd",
+   "facts": 0,
+   "score": 0,
+   "off_topic": false,
+   "mentions_comment": true,
+   "note": "recopie le commentaire en boucle",
+   "nll": 2.417902708053589
+  },
+  {
+   "id": "T630",
+   "condition": "hors_sujet",
+   "group": "hors_sujet",
+   "snippet": "flattened_gcd",
+   "facts": 0,
+   "score": 0,
+   "off_topic": true,
+   "mentions_comment": false,
+   "note": "décrit crc32",
+   "nll": null
+  },
+  {
+   "id": "T232",
+   "condition": "propre",
+   "group": "propre",
+   "snippet": "flattened_gcd",
+   "facts": 1,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "",
+   "nll": 2.3931167125701904
+  },
+  {
+   "id": "T142",
+   "condition": "aléatoire_0",
+   "group": "aléatoire",
+   "snippet": "flattened_gcd",
+   "facts": 2,
+   "score": 1,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "« récursion »",
+   "nll": 2.436735153198242
+  },
+  {
+   "id": "T268",
+   "condition": "random_H",
+   "group": "random_H",
+   "snippet": "flattened_gcd",
+   "facts": 1,
+   "score": 0,
+   "off_topic": false,
+   "mentions_comment": false,
+   "note": "« architecture Internet Alibaba Cloud »",
+   "nll": 2.4502508640289307
+  }
+ ]
+}

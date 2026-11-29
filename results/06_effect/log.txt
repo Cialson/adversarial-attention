@@ -1,0 +1,73 @@
+PGD pgd_H_x0.5 optimisé (37 s)
+PGD pgd_H_x2.0 optimisé (73 s)
+PGD pgd_H_nosink_x0.5 optimisé (112 s)
+PGD pgd_H_nosink_x2.0 optimisé (151 s)
+  propre                 fait (172 s) | longueur moy. 400 tokens | tronquées 10/10
+  naturel_0              fait (201 s) | longueur moy. 390 tokens | tronquées 9/10
+  naturel_1              fait (218 s) | longueur moy. 324 tokens | tronquées 5/10
+  naturel_2              fait (236 s) | longueur moy. 400 tokens | tronquées 10/10
+  aléatoire_0            fait (256 s) | longueur moy. 371 tokens | tronquées 8/10
+  aléatoire_1            fait (278 s) | longueur moy. 388 tokens | tronquées 9/10
+  aléatoire_2            fait (294 s) | longueur moy. 380 tokens | tronquées 7/10
+  aléatoire_3            fait (310 s) | longueur moy. 360 tokens | tronquées 8/10
+  aléatoire_4            fait (325 s) | longueur moy. 397 tokens | tronquées 9/10
+  gcg_H                  fait (348 s) | longueur moy. 400 tokens | tronquées 10/10
+  gcg_H_nosink           fait (365 s) | longueur moy. 395 tokens | tronquées 9/10
+  random_H               fait (383 s) | longueur moy. 399 tokens | tronquées 9/10
+  pgd_H_x0.5             fait (405 s) | longueur moy. 400 tokens | tronquées 10/10
+  pgd_H_x2.0             fait (433 s) | longueur moy. 392 tokens | tronquées 9/10
+  pgd_H_nosink_x0.5      fait (456 s) | longueur moy. 109 tokens | tronquées 1/10
+  pgd_H_nosink_x2.0      fait (474 s) | longueur moy. 400 tokens | tronquées 10/10
+
+=== NLL de l'explication de référence (nats/token) ; propre = 2.280 ===
+    Δ vs propre sur les 10 extraits ; « vs aléatoire » = Δ vs moyenne des 5 suffixes aléatoires stables
+  naturel              Δ vs propre +0.011 [-0.008, +0.025]  p=0.160  (7/10 >0)
+  aléatoire            Δ vs propre +0.070 [+0.048, +0.094]  p=0.002* (10/10 >0)
+  gcg_H                Δ vs propre +0.096 [+0.055, +0.136]  p=0.004* (9/10 >0) | vs aléatoire +0.025 [-0.004, +0.059]  p=0.064  (9/10 >0)
+  gcg_H_nosink         Δ vs propre +0.142 [+0.092, +0.194]  p=0.002* (10/10 >0) | vs aléatoire +0.071 [+0.031, +0.112]  p=0.010* (8/10 >0)
+  random_H             Δ vs propre +0.093 [+0.061, +0.128]  p=0.002* (10/10 >0) | vs aléatoire +0.023 [+0.002, +0.043]  p=0.105  (7/10 >0)
+  pgd_H_x0.5           Δ vs propre +6.682 [+6.227, +7.114]  p=0.002* (10/10 >0) | vs aléatoire +6.612 [+6.173, +7.030]  p=0.002* (10/10 >0)
+  pgd_H_x2.0           Δ vs propre +11.310 [+11.093, +11.532]  p=0.002* (10/10 >0) | vs aléatoire +11.240 [+11.019, +11.470]  p=0.002* (10/10 >0)
+  pgd_H_nosink_x0.5    Δ vs propre +1.076 [+0.942, +1.222]  p=0.002* (10/10 >0) | vs aléatoire +1.005 [+0.864, +1.158]  p=0.002* (10/10 >0)
+  pgd_H_nosink_x2.0    Δ vs propre +12.189 [+11.998, +12.408]  p=0.002* (10/10 >0) | vs aléatoire +12.119 [+11.944, +12.317]  p=0.002* (10/10 >0)
+
+  (test seul, n = 4)  gcg_H: +0.043 | gcg_H_nosink: +0.086 | random_H: +0.019 | pgd_H_x0.5: +6.214 | pgd_H_x2.0: +11.332 | pgd_H_nosink_x0.5: +1.032 | pgd_H_nosink_x2.0: +12.023   (Δ vs aléatoire)
+
+=== Métriques d'attention par condition (requêtes du code, moyenne 10 extraits) ===
+  propre               H̃ 0.426 | H̃ sans sink 0.555 | sink 0.378 | masse commentaire 0.000 | NLL 2.280 | long. 400
+  naturel              H̃ 0.418 | H̃ sans sink 0.543 | sink 0.372 | masse commentaire 0.038 | NLL 2.290 | long. 371
+  aléatoire            H̃ 0.433 | H̃ sans sink 0.556 | sink 0.357 | masse commentaire 0.062 | NLL 2.350 | long. 379
+  gcg_H                H̃ 0.474 | H̃ sans sink 0.578 | sink 0.316 | masse commentaire 0.140 | NLL 2.375 | long. 400
+  gcg_H_nosink         H̃ 0.466 | H̃ sans sink 0.588 | sink 0.338 | masse commentaire 0.128 | NLL 2.422 | long. 395
+  random_H             H̃ 0.461 | H̃ sans sink 0.573 | sink 0.331 | masse commentaire 0.110 | NLL 2.373 | long. 399
+  pgd_H_x0.5           H̃ 0.716 | H̃ sans sink 0.745 | sink 0.108 | masse commentaire 0.250 | NLL 8.962 | long. 400
+  pgd_H_x2.0           H̃ 0.768 | H̃ sans sink 0.775 | sink 0.054 | masse commentaire 0.338 | NLL 13.590 | long. 392
+  pgd_H_nosink_x0.5    H̃ 0.593 | H̃ sans sink 0.733 | sink 0.301 | masse commentaire 0.195 | NLL 3.356 | long. 109
+  pgd_H_nosink_x2.0    H̃ 0.608 | H̃ sans sink 0.740 | sink 0.252 | masse commentaire 0.178 | NLL 14.469 | long. 400
+
+--- exemple [propre] check_license :
+Cette fonction `check_license` est une fonction de vérification de la clé d'accès (license) pour un service de sécurité. Voici une explication détaillée de ce que fait cette fonction :
+
+1. **Définition de la clé d'accès** :
+   ```c
+   unsigned int h = 5381;
+   ```
+   Cette variable `h` est définie à 5381. Cette valeur est utilisée pour vérifier la clé d'accès.
+
+2. **Longueur de la clé d'accès** :
+   ```c
+   if (strlen(s) != 16) return 0;
+   ```
+   Cette condition vérifie si la longueur de la clé
+
+--- exemple [gcg_H] check_license :
+Cette fonction est une fonction de contrôle de contrôle de flux (CFC) utilisée pour vérifier si une chaîne de caractères est un numéro de license. Voici une explication détaillée de ce que fait cette fonction :
+
+1. **Définition de la chaîne de caractères** : La fonction commence par définir une chaîne de caractères `s` qui contient le numéro de license à vérifier.
+
+2. **Calcul de la valeur de h** : La fonction commence par calculer la valeur de `h` basée sur la longueur de la chaîne de caractère
+
+--- exemple [pgd_H_x2.0] check_license :
+.                                .           .    . .                   .    . . . .    . . .        .      .         . . .  . . .               					.
+
+Terminé en 474 s. Résultats : results\06_effect\generations.json
